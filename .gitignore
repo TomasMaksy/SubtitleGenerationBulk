@@ -5,3 +5,37 @@ dist
 
 # Ignore the output video from Git but not videos you import into src/.
 out
+
+
+*.mp4
+*.mov
+*.avi
+*.mkv
+*.flv
+*.wmv
+*.webm
+*.m4v
+*.m4a
+*.m4b
+*.m4p
+*.m4v
+
+*.srt
+*.vtt
+*.ass
+*.ssa
+*.sub
+*.idx
+*.sup
+*.mpl
+*.mpls
+*.mpls.idx
+*.mpls.sup
+
+/src/transcripts/*.json
+/public/subtitles/*.srt
+/public/subtitles/*.vtt
+/out/*.mp4
+/out/social-media/*.mp4
+
+/whisper.cpp/*
